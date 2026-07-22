@@ -1,0 +1,10 @@
+name = "devibe"
+main = "src/index.js"
+compatibility_date = "2024-11-06"
+
+# Serve everything in ./public as static files (index.html at "/").
+# The Worker in src/index.js runs for requests that don't match a file,
+# which is how /api/messages reaches our proxy code.
+[assets]
+directory = "./public"
+binding = "ASSETS"
